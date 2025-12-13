@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0f172a;           /* slate-900 */
+  --panel: #111827;        /* gray-900 */
+  --text: #e5e7eb;         /* gray-200 */
+  --accent: #22d3ee;       /* cyan-400 */
+  --danger: #ef4444;       /* red-500 */
+  --ok: #10b981;           /* emerald-500 */
+}
+
+[data-theme="light"] {
+  --bg: #f8fafc;           /* slate-50 */
+  --panel: #ffffff;
+  --text: #0f172a;         /* slate-900 */
+  --accent: #0ea5e9;       /* sky-500 */
+}
+
+html, body, #root {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  grid-template-rows: auto 1fr;
+  height: 100%;
+}
+
+.content {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: var(--panel);
+}
+
+/* Components */
+.card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 16px;
+  backdrop-filter: blur(6px);
+}

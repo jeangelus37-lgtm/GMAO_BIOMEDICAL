@@ -1,0 +1,14 @@
+{
+  "appTitle": "GMAO Biomédicale",
+  "search": "Recherche",
+  "create": "Créer",
+  "edit": "Modifier",
+  "delete": "Supprimer",
+  "save": "Enregistrer",
+  "cancel": "Annuler",
+  "noData": "Aucune donnée pour le moment",
+  "theme": "Thème",
+  "language": "Langue",
+  "dark": "Sombre",
+  "light": "Clair"
+}
